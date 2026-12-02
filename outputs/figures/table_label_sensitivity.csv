@@ -1,0 +1,7 @@
+eta_percent,split,n,positives,prevalence,series_zero,series_less_than_5
+0.25,train_initial,89760,7525,0.08383467023172905,1,14
+0.25,validation_development,177140,15464,0.08729818222874562,0,2
+0.5,train_initial,89760,6438,0.07172459893048129,2,31
+0.5,validation_development,177140,13140,0.07417861578412555,0,4
+1.0,train_initial,89760,5575,0.06211007130124777,12,81
+1.0,validation_development,177140,10907,0.06157276730269843,0,22

@@ -1,0 +1,40 @@
+{
+  "generated_utc": "2026-11-19T13:22:01.395476+00:00",
+  "config_sha256": "fb62043fba9d9533a8619f80267d464393ae461f5370fe01761bc67a81b80309",
+  "raw_sha256": "36a2f2347ad9ffaa4a22eed5f231c6dfe2dfa61bdf2509a33609ab02eb446dda",
+  "main_label_minimum_pct": 0.5,
+  "folds": {
+    "F1": {
+      "train_end": "2023-06-30",
+      "val_start": "2023-07-01",
+      "val_end": "2023-12-31"
+    },
+    "F2": {
+      "train_end": "2023-12-31",
+      "val_start": "2024-01-01",
+      "val_end": "2024-06-30"
+    },
+    "F3": {
+      "train_end": "2024-06-30",
+      "val_start": "2024-07-01",
+      "val_end": "2024-12-31"
+    },
+    "F4": {
+      "train_end": "2024-12-31",
+      "val_start": "2025-01-01",
+      "val_end": "2025-06-30"
+    }
+  },
+  "seeds": [
+    42,
+    123,
+    2024
+  ],
+  "models": [
+    "M1",
+    "M2",
+    "M3",
+    "M4"
+  ],
+  "warning": "Publikasikan hanya hasil run completed dan holdout setelah freeze protokol"
+}

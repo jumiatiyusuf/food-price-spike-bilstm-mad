@@ -1,0 +1,2 @@
+epoch,train_weighted_bce,val_unweighted_bce,val_ap,best_epoch,seconds
+1,1.0442929118871689,0.7343605756759644,0.11178168683638151,1,0.16689276695251465

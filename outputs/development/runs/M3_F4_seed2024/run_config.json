@@ -1,0 +1,104 @@
+{
+  "model": "M3",
+  "fold": "F4",
+  "seed": 2024,
+  "mode": "development",
+  "config": {
+    "project": "PIHPS BiLSTM dan Volatility-Aware Temporal Attention M1-M4",
+    "source_file": "notebooks/hasil_gabungan.csv",
+    "weekday_only": true,
+    "lookback": 30,
+    "rolling_window": 90,
+    "alpha_grid": [
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5,
+      1.75,
+      2.0,
+      2.25,
+      2.5,
+      2.75,
+      3.0,
+      3.25,
+      3.5,
+      3.75,
+      4.0
+    ],
+    "alpha_target_positive": 0.1,
+    "alpha_training_end": "2023-06-30",
+    "main_eta_percent": 0.5,
+    "sensitivity_eta_percent": [
+      0.25,
+      0.5,
+      1.0
+    ],
+    "development_end": "2025-06-30",
+    "test_start": "2025-07-01",
+    "test_end": "2026-02-12",
+    "folds": {
+      "F1": {
+        "train_end": "2023-06-30",
+        "val_start": "2023-07-01",
+        "val_end": "2023-12-31"
+      },
+      "F2": {
+        "train_end": "2023-12-31",
+        "val_start": "2024-01-01",
+        "val_end": "2024-06-30"
+      },
+      "F3": {
+        "train_end": "2024-06-30",
+        "val_start": "2024-07-01",
+        "val_end": "2024-12-31"
+      },
+      "F4": {
+        "train_end": "2024-12-31",
+        "val_start": "2025-01-01",
+        "val_end": "2025-06-30"
+      }
+    },
+    "models": [
+      "M1",
+      "M2",
+      "M3",
+      "M4"
+    ],
+    "seeds": [
+      42,
+      123,
+      2024
+    ],
+    "epsilon_min": 1e-06,
+    "epsilon_quantile": 0.25,
+    "epsilon_min_positive_n": 30,
+    "epsilon_min_provinces": 2,
+    "epsilon_min_months": 3,
+    "attention_z_clip": 20.0,
+    "train": {
+      "max_epochs": 40,
+      "patience": 7,
+      "min_delta": 1e-05,
+      "batch_size": 64,
+      "eval_batch_size": 512,
+      "hidden_size": 64,
+      "n_layers": 2,
+      "dropout": 0.3,
+      "learning_rate": 0.0001,
+      "weight_decay": 0.01,
+      "attention_dim": 64,
+      "grad_clip": 1.0,
+      "num_workers": 0,
+      "cpu_threads": 4,
+      "classification_threshold": 0.5
+    }
+  },
+  "config_sha256": "fb62043fba9d9533a8619f80267d464393ae461f5370fe01761bc67a81b80309",
+  "device": "cpu",
+  "train_target_end": "2024-12-31",
+  "validation_target_start": "2025-01-01",
+  "n_train": 223040,
+  "n_val": 43860,
+  "source_sha256": "36a2f2347ad9ffaa4a22eed5f231c6dfe2dfa61bdf2509a33609ab02eb446dda"
+}

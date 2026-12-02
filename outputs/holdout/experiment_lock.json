@@ -1,0 +1,19 @@
+{
+  "config_sha256": "fb62043fba9d9533a8619f80267d464393ae461f5370fe01761bc67a81b80309",
+  "selected_epochs": {
+    "M1_seed42": 14,
+    "M1_seed123": 8,
+    "M1_seed2024": 15,
+    "M2_seed42": 10,
+    "M2_seed123": 10,
+    "M2_seed2024": 15,
+    "M3_seed42": 10,
+    "M3_seed123": 14,
+    "M3_seed2024": 8,
+    "M4_seed42": 10,
+    "M4_seed123": 8,
+    "M4_seed2024": 8
+  },
+  "selection_basis": "median best validation epoch across 4 folds; determined before holdout",
+  "classification_threshold": 0.5
+}

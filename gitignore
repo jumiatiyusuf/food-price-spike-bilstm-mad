@@ -1,0 +1,24 @@
+# Environment dan cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.env
+
+# Dataset lokal dan data hasil pengolahan
+/notebooks/hasil_gabungan.csv
+/data/raw/
+/data/processed/
+/docs/
+
+# Eksperimen lama dan checkpoint sementara
+/outputs/development_arsip*/
+/outputs/holdout_arsip*/
+/outputs/smoke/
+checkpoint_latest.pt
+
+# File sistem
+.DS_Store
+Thumbs.db

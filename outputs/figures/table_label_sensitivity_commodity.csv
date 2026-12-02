@@ -1,0 +1,61 @@
+eta_percent,split,komoditas,n,positives,prevalence
+0.25,train_initial,Bawang Merah,8976,953,0.10617201426024955
+0.25,train_initial,Bawang Putih,8976,881,0.098150623885918
+0.25,train_initial,Beras,8976,840,0.09358288770053476
+0.25,train_initial,Cabai Merah,8976,854,0.09514260249554367
+0.25,train_initial,Cabai Rawit,8976,847,0.09436274509803921
+0.25,train_initial,Daging Ayam,8976,856,0.09536541889483066
+0.25,train_initial,Daging Sapi,8976,320,0.035650623885918005
+0.25,train_initial,Gula Pasir,8976,438,0.04879679144385027
+0.25,train_initial,Minyak Goreng,8976,665,0.07408645276292335
+0.25,train_initial,Telur Ayam,8976,871,0.09703654188948306
+0.25,validation_development,Bawang Merah,17714,2213,0.12492943434571525
+0.25,validation_development,Bawang Putih,17714,1432,0.08084001354860562
+0.25,validation_development,Beras,17714,1579,0.08913853449249182
+0.25,validation_development,Cabai Merah,17714,1760,0.09935644123292312
+0.25,validation_development,Cabai Rawit,17714,1864,0.10522750366941402
+0.25,validation_development,Daging Ayam,17714,1599,0.09026758496104775
+0.25,validation_development,Daging Sapi,17714,610,0.0344360392909563
+0.25,validation_development,Gula Pasir,17714,1558,0.08795303150050807
+0.25,validation_development,Minyak Goreng,17714,1369,0.0772835045726544
+0.25,validation_development,Telur Ayam,17714,1480,0.08354973467313989
+0.5,train_initial,Bawang Merah,8976,953,0.10617201426024955
+0.5,train_initial,Bawang Putih,8976,876,0.09759358288770054
+0.5,train_initial,Beras,8976,396,0.04411764705882353
+0.5,train_initial,Cabai Merah,8976,854,0.09514260249554367
+0.5,train_initial,Cabai Rawit,8976,847,0.09436274509803921
+0.5,train_initial,Daging Ayam,8976,856,0.09536541889483066
+0.5,train_initial,Daging Sapi,8976,249,0.027740641711229946
+0.5,train_initial,Gula Pasir,8976,187,0.020833333333333332
+0.5,train_initial,Minyak Goreng,8976,371,0.04133244206773619
+0.5,train_initial,Telur Ayam,8976,849,0.0945855614973262
+0.5,validation_development,Bawang Merah,17714,2208,0.12464717172857627
+0.5,validation_development,Bawang Putih,17714,1409,0.07954160550976629
+0.5,validation_development,Beras,17714,731,0.04126679462571977
+0.5,validation_development,Cabai Merah,17714,1760,0.09935644123292312
+0.5,validation_development,Cabai Rawit,17714,1864,0.10522750366941402
+0.5,validation_development,Daging Ayam,17714,1589,0.08970305972676978
+0.5,validation_development,Daging Sapi,17714,515,0.02907304956531557
+0.5,validation_development,Gula Pasir,17714,978,0.05521056791238568
+0.5,validation_development,Minyak Goreng,17714,724,0.04087162696172519
+0.5,validation_development,Telur Ayam,17714,1362,0.07688833690865982
+1.0,train_initial,Bawang Merah,8976,939,0.10461229946524064
+1.0,train_initial,Bawang Putih,8976,809,0.09012923351158646
+1.0,train_initial,Beras,8976,207,0.023061497326203207
+1.0,train_initial,Cabai Merah,8976,854,0.09514260249554367
+1.0,train_initial,Cabai Rawit,8976,847,0.09436274509803921
+1.0,train_initial,Daging Ayam,8976,822,0.09157754010695188
+1.0,train_initial,Daging Sapi,8976,174,0.019385026737967916
+1.0,train_initial,Gula Pasir,8976,90,0.010026737967914439
+1.0,train_initial,Minyak Goreng,8976,159,0.01771390374331551
+1.0,train_initial,Telur Ayam,8976,674,0.0750891265597148
+1.0,validation_development,Bawang Merah,17714,2145,0.12109066275262505
+1.0,validation_development,Bawang Putih,17714,1241,0.07005758157389635
+1.0,validation_development,Beras,17714,388,0.02190357908998532
+1.0,validation_development,Cabai Merah,17714,1758,0.09924353618606752
+1.0,validation_development,Cabai Rawit,17714,1864,0.10522750366941402
+1.0,validation_development,Daging Ayam,17714,1513,0.0854126679462572
+1.0,validation_development,Daging Sapi,17714,360,0.020322908434007
+1.0,validation_development,Gula Pasir,17714,423,0.023879417409958224
+1.0,validation_development,Minyak Goreng,17714,322,0.018177712543750706
+1.0,validation_development,Telur Ayam,17714,893,0.05041210342102292
